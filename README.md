@@ -53,9 +53,9 @@ Increase it (e.g., 0.25) to catch more subtle errors.
 Decrease it (e.g., 0.10) to reduce false alarms.
 
 📂 File Structure
-logic_main.ipynb: Core detection engine.
+logic.ipynb: Core detection engine.
 
-evaluation_report.ipynb: Visualization and performance metrics.
+evaluat.ipynb: Visualization and performance metrics.
 
 QA_results.csv: The final error report for the client.
 
